@@ -1,0 +1,66 @@
+[
+ {
+  "TimeGenerated": "2026-08-03T03:12:17.000Z",
+  "Id": "aef90316-b440-41f4-86d5-88a83beaddc2",
+  "CorrelationId": "adc047aa-c803-4807-a3e9-491c511093be",
+  "TenantId": "8f2b1c4e-7a93-4d61-b2f8-3e9c5a1d7042",
+  "OperationName": "User registered security info",
+  "Category": "UserManagement",
+  "Result": "success",
+  "ResultReason": "",
+  "ActivityDisplayName": "User registered security info",
+  "InitiatedBy": {
+   "user": {
+    "userPrincipalName": "margaret.hale@kestrelwater.co.uk",
+    "displayName": "margaret.hale",
+    "ipAddress": "154.113.42.23"
+   }
+  },
+  "TargetResources": [
+   {
+    "type": "User",
+    "displayName": "margaret.hale@kestrelwater.co.uk",
+    "id": "a1c9e740-5b2d-4f18-9e63-0d7a4b8c2f31",
+    "modifiedProperties": [
+     {
+      "displayName": "StrongAuthenticationMethod",
+      "oldValue": "[{\"MethodType\":\"PhoneAppNotification\"}]",
+      "newValue": "[{\"MethodType\":\"PhoneAppNotification\"},{\"MethodType\":\"PhoneAppOTP\",\"Device\":\"Authenticator-NG\"}]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "TimeGenerated": "2026-08-03T03:19:17.000Z",
+  "Id": "8d436e23-d170-4b2a-9e4e-2b1f6bdf79ee",
+  "CorrelationId": "591a4b0a-eada-4932-808a-b7aca5f043db",
+  "TenantId": "8f2b1c4e-7a93-4d61-b2f8-3e9c5a1d7042",
+  "OperationName": "Update user",
+  "Category": "UserManagement",
+  "Result": "success",
+  "ResultReason": "",
+  "ActivityDisplayName": "Update user",
+  "InitiatedBy": {
+   "user": {
+    "userPrincipalName": "margaret.hale@kestrelwater.co.uk",
+    "displayName": "margaret.hale",
+    "ipAddress": "154.113.42.23"
+   }
+  },
+  "TargetResources": [
+   {
+    "type": "User",
+    "displayName": "margaret.hale@kestrelwater.co.uk",
+    "id": "a1c9e740-5b2d-4f18-9e63-0d7a4b8c2f31",
+    "modifiedProperties": [
+     {
+      "displayName": "AlternateEmailAddress",
+      "oldValue": "null",
+      "newValue": "\"m.hale.recovery@mail-secure-uk.com\""
+     }
+    ]
+   }
+  ]
+ }
+]
