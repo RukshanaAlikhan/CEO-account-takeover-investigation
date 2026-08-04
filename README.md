@@ -1,4 +1,4 @@
-#CEO ACCOUNT TAKEOVER - An investigation using Microsoft Sentinel 
+# CEO ACCOUNT TAKEOVER - An investigation using Microsoft Sentinel 
 
 So think of this , it was 2 AM, and you woke up to a password spray that turns into a BEC (business email compromise), investigation is done end to end in Microsoft Sentinel , with real KQL rules and one detection that doesnt work , which turned out to be the interesting bit. 
 
