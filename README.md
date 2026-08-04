@@ -1,6 +1,6 @@
 # CEO ACCOUNT TAKEOVER - An investigation using Microsoft Sentinel 
 
-So think of this , it was 2 AM, and you woke up to a password spray that turns into a BEC (business email compromise), investigation is done end to end in Microsoft Sentinel , with real KQL rules and one detection that doesnt work , which turned out to be the interesting bit. 
+So think of this , it was 4 AM, and you woke up to a password spray that turns into a BEC (business email compromise), investigation is done end to end in Microsoft Sentinel , with real KQL rules and one detection that doesnt work , which turned out to be the interesting bit. 
 
 Current Status -- Infrastructure, ingestion, and detection logics are hypothetical for lab purpose , and it is complete. Validation of those data are complete as well. Next, the focus is on Analytics rules , the writeup and a custom built response playbook, which are in progress.
 
