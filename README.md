@@ -31,7 +31,7 @@ Kestrel Water, a made up UK water utility, Over three consecutive nights someone
 | `schema.py`, `deploy.py`, `ingest.py` | Stands up the Azure side and pushes the data in through a Data Collection Rule. |
 (More coming in future) 
 
-##Running it 
+## Running it 
 Seeded, so the incident comes out identical for anyone who clones this:
  
 ```bash
