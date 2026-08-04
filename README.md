@@ -56,4 +56,14 @@ let SigninLogs = SigninLogs_CL | where isnotempty(EventTime) | extend TimeGenera
 let AuditLogs = AuditLogs_CL | where isnotempty(EventTime) | extend TimeGenerated = EventTime;
 let OfficeActivity = OfficeActivity_CL | where isnotempty(EventTime) | extend TimeGenerated = EventTime;
 ```
+
+## Still to do
  
+- Deploy the four detections as scheduled analytics rules with entity mapping
+- Work the incident through the investigation graph and write it up properly
+- A Logic App playbook: revoke sessions, notify, comment back on the incident
+- Lower the spray threshold to 8 and measure how much more of the campaign it recovers
+## Disclaimer
+Entirely synthetic. No real organisation, person or mailbox involved. The
+source IPs are from real allocated ranges for realism and are not indicators of
+anything.
